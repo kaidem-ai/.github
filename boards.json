@@ -12,16 +12,26 @@
     "repos": [],
     "categories": {
       "kaidem-ai/arctland-shop": "Clients",
+      "kaidem-ai/argentum": "Clients",
       "kaidem-ai/certification": "Clients",
       "kaidem-ai/cfflash": "Clients",
       "kaidem-ai/ev-shop": "Clients",
+      "kaidem-ai/hh-emails": "Clients",
       "kaidem-ai/lesville": "Clients",
+      "kaidem-ai/night-express": "Clients",
+      "kaidem-ai/roman": "Clients",
+      "kaidem-ai/selank": "Clients",
       "kaidem-ai/semax": "Clients",
+      "kaidem-ai/agent-infra": "Own",
+      "kaidem-ai/andrew-site": "Own",
       "kaidem-ai/catalogue": "Own",
       "kaidem-ai/freelance-monitor": "Own",
+      "kaidem-ai/freelance-ru": "Own",
+      "kaidem-ai/kaidem-portfolio": "Own",
       "kaidem-ai/kaidem-vault": "Own",
       "kaidem-ai/kaidem-website": "Own",
-      "kaidem-ai/andrew-site": "Own"
+      "kaidem-ai/upwork": "Own",
+      "kaidem-ai/vpn": "Own"
     }
   }
 }
