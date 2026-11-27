@@ -1,7 +1,7 @@
 {
-  "kaidem-ai/6": {
-    "name": "Work",
-    "id": "PVT_kwDOEtmzRs4BoVIa",
+  "andrewkim-pro/14": {
+    "name": "Задачи",
+    "id": "PVT_kwHOBP4O4M4BoVKU",
     "org": "kaidem-ai",
     "exclude": [
       "kaidem-ai/.github",
@@ -9,8 +9,11 @@
       "kaidem-ai/skills-vault",
       "kaidem-ai/ev-shop-legacy"
     ],
-    "repos": [],
+    "repos": [
+      "andrewkim-pro/tasks"
+    ],
     "categories": {
+      "andrewkim-pro/tasks": "Personal",
       "kaidem-ai/arctland-shop": "Clients",
       "kaidem-ai/argentum": "Clients",
       "kaidem-ai/certification": "Clients",
@@ -27,6 +30,7 @@
       "kaidem-ai/catalogue": "Own",
       "kaidem-ai/freelance-monitor": "Own",
       "kaidem-ai/freelance-ru": "Own",
+      "kaidem-ai/kaidem-center": "Own",
       "kaidem-ai/kaidem-portfolio": "Own",
       "kaidem-ai/kaidem-vault": "Own",
       "kaidem-ai/kaidem-website": "Own",
